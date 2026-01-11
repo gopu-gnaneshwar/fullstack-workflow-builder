@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+pydantic-settings
+python-dotenv
+psycopg2-binary
+sqlalchemy
+pymupdf
+chromadb
+openai
+tiktoken
